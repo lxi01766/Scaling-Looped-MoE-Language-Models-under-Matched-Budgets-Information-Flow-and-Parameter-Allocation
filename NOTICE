@@ -1,0 +1,18 @@
+Scaling Looped MoE Language Models under Matched Budgets: Information Flow and Parameter Allocation
+Public MoE loop-method reproduction adapters and recipes.
+
+Dependencies: Megatron-LM, MindSpeed and MindSpeed-LLM at the
+commits in sources.lock.json. Full upstream source trees are fetched separately;
+retain their respective LICENSE and NOTICE files when redistributing them.
+Native optimizer/index integration tests read pinned upstream code at runtime.
+
+Data: Ai2 allenai/dolma3_mix-6T; publisher attribution and ODC-BY terms apply.
+Tokenizer: Qwen/Qwen3-30B-A3B-Base; its pinned LICENSE and README are fetched
+alongside the tokenizer. Data and model weights are not distributed here.
+
+Parcae and SMELT method attribution and this experiment's adaptation scope
+are recorded in docs/architecture.md and docs/third_party.md.
+
+Evaluation task definitions and few-shot protocols are provided by EleutherAI's
+lm-evaluation-harness at the commit in configs/eval/sources.lock.json (MIT).
+Benchmark datasets are fetched separately under their respective terms.

@@ -1,0 +1,6 @@
+[
+  {"experiment":"/shared/runs/baseline/formal","recipe":"configs/recipes/baseline-train.json"},
+  {"experiment":"/shared/runs/loop_v3/formal","recipe":"configs/recipes/loop_v3-train.json"},
+  {"experiment":"/shared/runs/parcae_t2/formal","recipe":"configs/recipes/parcae_t2-train.json"},
+  {"experiment":"/shared/runs/smelt_b/formal","recipe":"configs/recipes/smelt_b-train.json"}
+]

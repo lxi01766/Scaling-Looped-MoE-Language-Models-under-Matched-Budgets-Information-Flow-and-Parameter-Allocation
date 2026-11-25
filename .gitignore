@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv*/
+/third_party/*/
+/data/
+/runs/
+/outputs/
+*.bin
+*.idx
+*.pt
+*.whl
+*.tar.gz
+*.env
+!*.env.example
+provider*.json
+*.log

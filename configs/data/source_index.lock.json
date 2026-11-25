@@ -1,0 +1,7 @@
+{
+  "raw_sha256": "8504d723e6d0116f80f6befdafe97f69f0c90b06c8b66cc4da982419009f1a2e",
+  "compressed_sha256": "9472d696aa4e4d649093ed43514b1fdcbc3b105ad0ecbedd867abb313dd995be",
+  "raw_bytes": 11614897,
+  "dataset": "allenai/dolma3_mix-6T",
+  "revision": "689a3ea2d8217e64d73a5058913fa43ad15e81aa"
+}

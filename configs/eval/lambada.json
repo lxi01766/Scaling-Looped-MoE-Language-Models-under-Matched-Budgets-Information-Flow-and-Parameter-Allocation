@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "targets": [
+    10000,
+    "final"
+  ],
+  "context_length": 4096,
+  "seed": 42,
+  "smoke_limit": 2,
+  "split": "test",
+  "tasks": [
+    {
+      "task": "lambada_openai",
+      "fewshot": 0,
+      "primary_metric": "acc"
+    }
+  ]
+}

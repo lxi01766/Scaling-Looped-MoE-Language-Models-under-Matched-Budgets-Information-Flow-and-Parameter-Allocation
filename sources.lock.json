@@ -1,0 +1,27 @@
+{
+  "repositories": {
+    "Megatron-LM": {
+      "url": "https://github.com/NVIDIA/Megatron-LM.git",
+      "commit": "a845aa7e12b3a117e24c2352b9e3e60bad2e3a17"
+    },
+    "MindSpeed": {
+      "url": "https://github.com/Ascend/MindSpeed.git",
+      "commit": "275e9a56751f05793181f6f5b96d6f411ae94fda"
+    },
+    "MindSpeed-LLM": {
+      "url": "https://github.com/Ascend/MindSpeed-LLM.git",
+      "commit": "d59b7d38329720fc7fb1e14c388b5da51c07f052"
+    }
+  },
+  "runtime_candidate": {
+    "python": "3.11.13",
+    "torch": "2.7.1",
+    "numpy": "1.26.0",
+    "transformers": "5.2.0",
+    "tokenizers": "0.22.2",
+    "tensorboard": "2.20.0",
+    "protobuf": "3.20.3",
+    "CANN": "9.1.0"
+  },
+  "compatibility_source": "MindSpeed-LLM/docs/en/release_notes_llm.md"
+}

@@ -1,0 +1,35 @@
+{
+  "record_date": "2026-11-17",
+  "measurement_completed_by": "2026-11-16",
+  "training_dataset": "allenai/dolma3_mix-6T",
+  "training_dataset_revision": "689a3ea2d8217e64d73a5058913fa43ad15e81aa",
+  "training_tokenizer": "Qwen/Qwen3-30B-A3B-Base tokenizer only",
+  "training_tokens_per_step": 8388608,
+  "validation": {
+    "split": "val",
+    "eval_iters": 10,
+    "global_batch_size": 2048,
+    "sequence_length": 4096,
+    "effective_tokens": 83886080,
+    "loss": "mean effective-token negative log likelihood in nats",
+    "ppl": "exp(validation_loss)",
+    "source": "log entries explicitly labeled on validation set; final test-set values excluded"
+  },
+  "lambada": {
+    "task": "lambada_openai",
+    "dataset": "EleutherAI/lambada_openai",
+    "dataset_config": "default",
+    "split": "test",
+    "samples": 5153,
+    "fewshot": 0,
+    "context_length": 4096,
+    "seed": 42,
+    "harness_commit": "d6de81643928d653435c431bae19945d41d32520",
+    "inference_devices": 16,
+    "expert_parallel": 8,
+    "backend": "native-ep8-full-prefix-v1",
+    "ppl": "official task perplexity over final-word conditional log likelihoods"
+  },
+  "scope": "Measurements from the completed 200B-token runs of the four methods (paper Table 3). configs/recipes and runtime/ are the cleaned public release of that code; the public wrapper has not been rerun end-to-end.",
+  "decontamination_audit_completed": false
+}

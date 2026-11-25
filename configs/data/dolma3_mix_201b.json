@@ -1,0 +1,36 @@
+{
+  "schema_version": 2,
+  "dataset": "allenai/dolma3_mix-6T",
+  "revision": "689a3ea2d8217e64d73a5058913fa43ad15e81aa",
+  "license": "odc-by",
+  "workers": 4,
+  "seed": 20261105,
+  "budgets": {
+    "train": 201000000000,
+    "val": 100000000,
+    "test": 100000000
+  },
+  "index_sha256": "8504d723e6d0116f80f6befdafe97f69f0c90b06c8b66cc4da982419009f1a2e",
+  "tokenizer_repo": "Qwen/Qwen3-30B-A3B-Base",
+  "tokenizer_revision": "1b75feb79f60b8dc6c5bc769a898c206a1c6a4f9",
+  "tokenizer_json_sha256": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+  "eod_token": "<|endoftext|>",
+  "eod_token_id": 151643,
+  "shard_tokens": 64000000,
+  "tokenizer_batch_size": 256,
+  "selection_policy": "Hash-sort all published raw shard filenames with the fixed seed; disjoint round-robin worker inventories; consume in order to exact per-worker Qwen-token budgets. Report actual source-token composition.",
+  "split_policy": "sha256(original published UTF-8 text) modulo 1000: 0 validation, 1 test, otherwise train. Exact repeated text cannot cross splits.",
+  "deduplication_policy": "Drop whitespace-only text; remove selected exact repeats within each worker; no new cross-worker fuzzy or exact deduplication claim. Preserve other published short text.",
+  "published_text_policy": "Use publisher text as-is; do not reapply provenance sa_remove_ranges metadata.",
+  "source_group_policy": "First component under data, before the first hyphen; retain original raw member paths in receipts.",
+  "output_dtype": "int32",
+  "budget_note": "201B inventory includes 1B reserve around a 200B training target; counts include appended EOD. Final selected document may be clipped to quota.",
+  "source_card": "https://huggingface.co/datasets/allenai/dolma3_mix-6T/tree/689a3ea2d8217e64d73a5058913fa43ad15e81aa",
+  "processing_code_sha256": {
+    "data_tools/prepare_cached_mix.py": "3359086f55be24036f8809a117dbbb1591cda4a573a5cb5895c8b2f4c48ce566",
+    "data_tools/commits.py": "a851e1907e3584d8b84e11b2b596ecd04a15569424795a04ca8155f09bb107d9",
+    "data_tools/snapshot_status.py": "92be5e87cc80d23630ff754862afb4290b24761a0a71aed466cfc47d160f6c90",
+    "data_tools/range_archive.py": "261ecf294ee8abd5c6031b6bf050b1bfae18b19f6d6df7d14eface859de89aa7",
+    "data_tools/indexed.py": "c0591874798312cca5d5a08b24053ab1f5f8560ac8f3888aef6938ddef1236d4"
+  }
+}
